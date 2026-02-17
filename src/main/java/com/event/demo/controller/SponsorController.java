@@ -3,6 +3,7 @@ package com.event.demo.controller;
 import java.util.List;
 
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -17,6 +18,7 @@ import com.event.demo.entity.Sponsor;
 import com.event.demo.service.SponsorJpaService;
 @RestController
 @RequestMapping("/sponsors")
+@CrossOrigin(origins = "http://localhost:5173")
 public class SponsorController {
 	
 	@Autowired
